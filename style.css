@@ -5,3 +5,9 @@ h2 { font-size: 19px; margin-top: 28px; }
 blockquote { margin: 12px 0; padding: 10px 14px; background: #fff; border-left: 3px solid #2f6f5e; }
 a { color: #2f6f5e; }
 .muted { color: #6b6f76; font-size: 15px; }
+.cta { margin: 12px 0; padding: 16px 18px; background: #fff; border: 2px solid #2f6f5e; border-radius: 10px; }
+.cta p { margin: 6px 0; }
+.small { font-size: 14px; color: #4a4f57; }
+table { border-collapse: collapse; width: 100%; background: #fff; font-size: 15px; }
+th, td { text-align: left; vertical-align: top; padding: 8px 10px; border: 1px solid #ddd; }
+th { background: #eef3f1; }
