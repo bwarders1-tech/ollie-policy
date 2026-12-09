@@ -9,30 +9,82 @@
 <body>
   <main>
     <h1>Privacy Policy</h1>
-    <p class="muted">Last updated: December 7, 2026</p>
+    <p class="muted">Last updated: December 8, 2026</p>
 
     <p>Ollie is a private personal assistant that Ben Warders runs on their own computer for their own use.
       Its only user is its owner. This policy explains how Ollie handles data from the owner's accounts,
-      including data received from Google APIs.</p>
+      including data received from Google APIs, Microsoft Graph, the Canva Connect API and the eBay API.</p>
 
     <h2>What Ollie accesses</h2>
     <ul>
-      <li><strong>Gmail (read-only):</strong> new messages in the owner's inbox, so Ollie can summarize them
-        for the owner. Promotions and Social are skipped.</li>
-      <li><strong>Later, only if the owner turns them on:</strong> the owner's Google Docs, Sheets, Drive and
-        Calendar, and sending email from the owner's Gmail. Ollie sends an email only after the owner approves
-        that exact email with a one-time code.</li>
+      <li><strong>Gmail:</strong> new messages in the owner's inbox, so Ollie can summarize them for the owner
+        (Promotions and Social are skipped), plus labels and archiving to keep the inbox tidy.</li>
+      <li><strong>Sending and trash:</strong> Ollie sends an email, or moves one to the trash, only after the owner
+        approves that exact action with a one-time code. It never permanently deletes email.</li>
+      <li><strong>Google Calendar, Drive, Docs, Sheets and Slides:</strong> Ollie reads events and files when the owner asks
+        about them, adds events for the owner (without guests), and makes new Docs and Sheets in a folder named
+        "Ollie". Changing or deleting an event, or adding to an existing file, happens only after the owner approves
+        that exact change. Sharing a file, or removing someone's access, happens only when the owner asks and approves that exact change. Ollie never deletes files.
+        It makes new presentations when asked; pictures in them are fetched by Google from public web addresses. It invites
+        people to events, or removes them, only with the owner's approval; Google then emails the guests.</li>
+      <li><strong>Microsoft OneDrive and Outlook (personal and school accounts):</strong> Ollie summarizes new Outlook
+        email for the owner, finds and reads OneDrive files when the owner asks, and makes new Word and Excel files in
+        a folder named "Ollie". It changes an existing file only after the owner approves that exact change, and saves
+        it as a new version of the same file. Ollie never deletes or shares OneDrive files.</li>
+      <li><strong>Canva:</strong> when the owner asks, Ollie finds the owner's designs, exports a design and sends the
+        file to the owner (exported files are kept on the owner's computer for 30 days), makes new designs (blank, or
+        from the owner's templates), and adds images the owner gives it to the owner's Canva uploads. Ollie never
+        deletes or changes existing designs.</li>
+      <li><strong>eBay messages:</strong> through eBay's official Message API, Ollie reads new messages from other
+        eBay members so it can summarize them for the owner. It sends an eBay message or reply only when the owner
+        asks and approves that exact message.</li>
+      <li><strong>Photos and files the owner sends Ollie on Telegram:</strong> Ollie looks at or reads them to answer the
+        owner, and keeps them on the owner's computer for 30 days (longer only when the owner asks Ollie to save one).</li>
+      <li><strong>The owner's profile:</strong> details the owner tells Ollie about themselves (name, birthday,
+        home address, phone, email addresses, school, work), kept on the owner's computer so Ollie can help them.
+        Ollie gives a detail to someone else only inside an action the owner approves.</li>
+      <li><strong>The owner's own text messages:</strong> read on the owner's own Mac (both what others sent and what the owner sent), so Ollie can summarize them. Only short summaries are kept, for 90 days; the full text is erased once summarized. Photos and files people text the owner are kept 30 days unless the owner saves one. Ollie sends a text from the owner's Mac only after the owner approves that exact text and recipient. A copy of the names, phone numbers and email addresses in the owner's Contacts is kept (replaced daily) so Ollie can find who to text.</li>
+      <li><strong>Phone calls:</strong> calls to and from Ollie's phone number are answered by OpenAI's voice service
+        and handled by Ollie on the owner's computer. Calls are not recorded and no transcript is kept: only a short
+        summary of each call, which goes to the owner. When someone other than the owner calls, Ollie only takes a
+        message for the owner. Ollie calls other people only for the owner, and the first call to any number needs
+        the owner's approval with a one-time code.</li>
+      <li><strong>The owner's home (Home Assistant):</strong> Ollie reads the state of the owner's devices (lights,
+        locks, garage, thermostat, alarm, sensors, and whether the owner is home) every minute, on the owner's own
+        network, to answer and control them for the owner, warn the owner about emergencies, and lock up when the
+        owner leaves. Unlocking, opening and disarming need the owner's own request at home or a one-time code.
+        Ollie never handles the alarm PIN or lock codes.</li>
+      <li><strong>The owner's home server and network:</strong> every 5 minutes Ollie checks the owner's server
+        (read-only), router and internet, and every 30 minutes lists the devices on the home network (address, maker
+        and hardware ID only) so it can tell the owner when one goes offline. It changes the server only with exact
+        commands the owner approves with a one-time code.</li>
+      <li><strong>Ollie's own web browser:</strong> Ollie uses a browser on the owner's computer to read web pages
+        for the owner (for example the weather from the National Weather Service, for the owner's area). Anything
+        that sends or buys needs the owner's approval with a one-time code. It signs in to sites the owner saved; when one of those emails a sign-in code, Ollie finds it in the owner's email, uses it once without storing it or sending it to the AI, and texts the owner. Passwords and card numbers are
+        filled only by the owner's password manager (Bitwarden) and never pass through the AI.</li>
+      <li><strong>Ollie improving itself:</strong> when the owner asks (or agrees to a proposal), Ollie has Claude
+        (Anthropic) write and test a new piece of itself on the owner's computer. The request, the parts being changed
+        and test results are sent to Anthropic for this; no passwords or logins are. A change goes live only with the
+        owner's one-time code, and the old version is kept so it can be put back.</li>
+      <li><strong>Ollie's dashboard:</strong> a page on the owner's computer, opened on the owner's Mac and, only over
+        the owner's private Tailscale network, on the owner's phone and a home tablet. Each device is added with a
+        one-time code; the owner's devices sign in with a passkey (Face ID / Touch ID), which stays on the device.
+        Ollie keeps only each device's name, its passkey's public key and when it was last used.</li>
     </ul>
 
     <h2>How it is used and stored</h2>
     <ul>
-      <li>Data is used only to give the owner summaries, reminders and answers that they asked for.</li>
-      <li>Everything is stored on the owner's own computer. The full text of an email is deleted as soon as it
+      <li>Data is used only to give the owner summaries, reminders and answers that they asked for, including
+        check-in texts, morning and evening summaries, and nudges about the owner's own routines, which Ollie works
+        out from the owner's own chats, message summaries, calendar and school work. These texts go only to the owner.</li>
+      <li>Everything is stored on the owner's own computer. The full text of a message is deleted as soon as it
         has been summarized; summaries are deleted after 90 days.</li>
       <li>Before anything is stored, sign-in codes, passwords, card and account numbers and money amounts are
         removed. Health and financial details are never kept.</li>
       <li>To write a summary, the text of a message is sent to the AI service that powers Ollie (Anthropic),
-        only to produce that summary for the owner.</li>
+        only to produce that summary for the owner. Photos and files the owner sends are sent to the same service so Ollie can
+        answer about them.</li>
+      <li>The sound of a call goes to OpenAI's voice service (with storage turned off) only to hold that conversation.</li>
     </ul>
 
     <h2>Sharing</h2>
@@ -44,7 +96,11 @@
 
     <h2>Removing access</h2>
     <p>The owner can remove Ollie's access at any time at
-      <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, and can delete
+      <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> (Google),
+      <a href="https://account.live.com/consent/Manage">account.live.com/consent/Manage</a> (personal Microsoft account),
+      <a href="https://myapps.microsoft.com">myapps.microsoft.com</a> (school Microsoft account), and in
+      eBay's account settings under third-party app access (eBay); for Canva, the owner can turn off the
+      integration in Canva's account settings or delete it in Canva's developer portal. The owner can delete
       stored summaries from Ollie's dashboard.</p>
 
     <h2>Contact</h2>
